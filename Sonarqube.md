@@ -8,3 +8,5 @@
 Sonar's [Clean as You Code](https://docs.sonarsource.com/sonarqube/latest/user-guide/clean-as-you-code/) approach eliminates many of the pitfalls that arise from reviewing code at a late stage in the development process. The Clean as You Code approach uses your [quality gate](https://docs.sonarsource.com/sonarqube/latest/user-guide/quality-gates/) to alert/inform you when there’s something to fix or review in your [new code](https://docs.sonarsource.com/sonarqube/latest/project-administration/clean-as-you-code-settings/defining-new-code/) (code that has been added or changed), allowing you to maintain high standards and focus on code quality.
 
 [Developing with Sonar](https://docs.sonarsource.com/sonarqube/latest/#developing-with-sonar)
+
+![Overview](images/sonarqube.png)
