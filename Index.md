@@ -2,4 +2,4 @@
 
 > 1. [Home](Home.md)
 > 2. [Fossid OpenSource](./Fossid.md)
-> 3. [Synchronization](./Synchronization.md)
+> 3. [ROS Installation](./ROS.md)
