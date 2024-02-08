@@ -1,5 +1,5 @@
 #Index Page
 
-    1.[Home](./Home.md)
-    2.[Publication](./Publication.md)
-    3.[Synchronization](./Synchronization.md)
+    > [Home](/Home.md)
+    > [Publication](./Publication.md)
+    > [Synchronization](./Synchronization.md)
